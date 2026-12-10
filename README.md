@@ -60,3 +60,7 @@ defragen condenses and rewrites the best parts of these repositories:
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Interaction and motion design |
 
 Which skill each part comes from is listed in [`defragen/CREDITS.md`](defragen/CREDITS.md). Credit and thanks to all of their authors.
+
+## License
+
+[MIT](LICENSE). The source repositories listed above keep their own licences.
