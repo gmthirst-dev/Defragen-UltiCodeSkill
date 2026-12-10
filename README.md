@@ -46,6 +46,17 @@ cp -R Defragen-UltiCodeSkill/defragen ~/.claude/skills/defragen
 
 **Claude apps (claude.ai / desktop):** zip the `defragen` folder (so `defragen/SKILL.md` is inside the zip) and upload it as a skill in your Claude settings, where your plan and organization allow custom skills.
 
-## Credits
+## Built from
 
-defragen condenses and rewrites ideas from Superpowers (Jesse Vincent), Matt Pocock's skills, Andrej Karpathy's coding guidelines, Anthropic's frontend-design skill and ADR format, and Emil Kowalski's design-engineering skills. See [`defragen/CREDITS.md`](defragen/CREDITS.md).
+defragen condenses and rewrites the best parts of these repositories:
+
+| Repository | What defragen takes from it |
+|---|---|
+| [obra/superpowers](https://github.com/obra/superpowers) | Brainstorming, test-driven development, systematic debugging, verification before completion |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Debugging feedback loop, deep-module architecture vocabulary |
+| [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | Karpathy's coding behaviour rules |
+| [anthropics/skills](https://github.com/anthropics/skills) | Front-end visual design (`frontend-design`) |
+| [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Architecture Decision Record format (`engineering` plugin) |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Interaction and motion design |
+
+Which skill each part comes from is listed in [`defragen/CREDITS.md`](defragen/CREDITS.md). Credit and thanks to all of their authors.
